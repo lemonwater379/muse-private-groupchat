@@ -1,0 +1,25 @@
+# Secrets and local access material
+.env
+*.env
+admin.env
+*.pem
+*.key
+
+# Runtime data and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.bak-*
+
+# Build outputs
+server-rust/target/
+target/
+__pycache__/
+*.pyc
+
+# Generated binary assets
+assets/*.webp
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
